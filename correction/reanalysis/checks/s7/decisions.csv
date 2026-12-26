@@ -1,0 +1,4 @@
+case,inputs_changed,eligible_changed,became_testable,over_cap,p_original,p_revised,p_lost,p_gained,bh_original,bh_revised,bh_lost,bh_gained
+experimental,2695,2420,100,15,2960,2983,53,76,1702,1717,29,44
+independent,2623,2378,118,21,5542,5580,58,96,4449,4472,52,75
+correlated,2581,2338,103,23,5569,5604,69,104,4277,4290,60,73
